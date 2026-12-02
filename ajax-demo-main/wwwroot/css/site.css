@@ -1,0 +1,284 @@
+body {
+    /* background-image: url(/images/forest.JPG);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; */
+    /* background-position: fixed; */
+}
+
+h3 {
+  margin-block-start: 0em;
+}
+
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-lift:hover,
+.hover-lift:focus-visible {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hover-lift {
+    transition: none;
+  }
+}
+
+.form-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+
+.form-container.main {
+  max-width: 80vw;
+  padding-bottom: 4rem;
+  padding-top: 4rem;
+}
+
+.container {
+  max-width: 80vw;
+}
+
+.main > p {
+  color: #ffffff86;
+  font-size: medium;
+}
+
+
+.form-container h1 {
+  margin-bottom: 10px;
+}
+
+.form-container p.description {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.main > p.description {
+  color: #fff;
+}
+
+.form-group {
+text-align: left;
+margin-bottom: 20px;
+}
+
+.form-group label {
+font-weight: 600;
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group input[type="email"],
+.form-group input[type="date"],
+.form-group select {
+width: 100%;
+height: 46px;
+padding: 0 15px;
+margin-top: 7px;
+border: 1px solid #ccc;
+border-radius: 10px;
+box-sizing: border-box;
+font-size: 16px;
+font-family: Arial, Helvetica, sans-serif;
+background: #fff;
+transition: border-color 0.2s, box-shadow 0.2s;
+}
+/* .form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group input[type="email"],
+.form-group input[type="date"],
+.form-group select {
+width: 100%;
+padding: 12px 15px;
+margin-top: 7px;
+border: 1px solid #ccc;
+border-radius: 10px;
+box-sizing: border-box;
+font-size: 16px;
+} */
+
+.form-group select {
+    padding-right: 20px;
+}
+
+.form-group input:focus {
+outline: none;
+border-color: #007bff;
+}
+
+.speciality {
+margin-top: 10px;
+}
+
+.speciality label {
+font-weight: normal;
+margin-left: 5px;
+}
+
+.speciality input {
+    margin-bottom: 20px;
+}
+
+.form-button {
+width: 100%;
+padding: 13px;
+border: none;
+border-radius: 10px;
+background: #007bff;
+color: white;
+font-size: 16px;
+cursor: pointer;
+transition: all ease 0.125s;
+}
+
+.form-button:hover {
+  background: #0056b3;
+}
+
+.form-button-clear {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  background: #ffffff;
+  color: #007bff;
+  font-size: 16px;
+  cursor: pointer;
+  border: 1px solid #007bff;
+  transition: all ease 0.125s;
+} 
+
+.form-button-clear:hover {
+  background: #007bff;
+  border: 1px solid #0056b3;
+  color: #ffffff;
+}
+
+.result {
+margin-top: 25px;
+padding: 20px;
+background: #f5f5f5;
+border-radius: 12px;
+text-align: left;
+}
+
+#result-container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.anketa{
+  max-width: 50vw;
+}
+
+.person-card {
+    width: 100%;
+    max-width: 18rem;
+    border: 0;
+    background: #ffffff;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.person-card .card-body {
+    padding: 3.4rem 1.25rem 1.25rem;
+}
+
+.person-card__photo {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.person-card .card-id {
+    min-width: 2rem;
+    height: 2rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: gray;
+    z-index: 2;
+}
+
+.person-card .form-button-clear {
+    width: 2rem;
+    height: 2rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    color: #dc3545;
+    transition: all 0.15s ease;
+    z-index: 2;
+}
+
+.person-card .form-button-clear:hover {
+    background: #dc3545;
+    border-color: #dc3545;
+    color: #ffffff;
+}
+
+.person-card .card-name {
+    font-size: 1rem;
+    font-weight: 650;
+    margin-bottom: 0;
+}
+
+.person-card .card-speciality {
+    font-size: 0.9rem;
+}
+
+.person-card-label {
+    margin-bottom: 0.2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.125em;
+    color: #8a94a6;
+}
+
+.person-card-value {
+    font-size: 0.95rem;
+    color: #212529;
+    word-break: break-word;
+}
+
+.nav-item a {
+  color: rgb(48, 48, 48) !important;
+  font-weight: 400 !important;
+  transition: all 0.1s;
+  &:hover {
+    color: black;
+    font-weight: 500 !important;
+  }
+  &::after {
+    content: attr(data-text);
+    display: block;
+    font-weight: bold;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+.text-purple-700 {
+  color: #432874 !important; 
+}
+
+.btn:hover {
+  background-color: #4e4e4e !important;
+}
+
+.btn-outline-dark:hover {
+  color: white !important;
+}
