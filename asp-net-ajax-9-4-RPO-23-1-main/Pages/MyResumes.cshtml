@@ -1,0 +1,75 @@
+@page
+@model MyResumesModel
+@{
+    ViewData["Title"] = "Мои резюме";
+}
+
+<div class="my-resumes-page">
+    <section class="my-resumes-hero">
+        <div>
+            <p class="my-resumes-label">ЛИЧНЫЙ КАБИНЕТ</p>
+            <h1>Мои резюме</h1>
+            <p>Здесь собраны резюме, которые вы создали на CollegeJob.</p>
+        </div>
+        <a class="my-resumes-create" asp-page="/CreateResume">＋ Создать резюме</a>
+    </section>
+
+    <div class="my-resumes-summary">
+        <span>Ваши резюме</span>
+        <strong>@Model.Students.Count</strong>
+    </div>
+
+    @if (Model.Students.Count == 0)
+    {
+        <section class="my-resumes-empty">
+            <div class="my-resumes-empty-icon">＋</div>
+            <h2>Пока здесь пусто</h2>
+            <p>Создайте первое резюме, чтобы рассказать о своих навыках.</p>
+            <a asp-page="/CreateResume">Создать резюме</a>
+        </section>
+    }
+    else
+    {
+        <div class="my-resumes-grid">
+            @foreach (var student in Model.Students)
+            {
+                <article class="my-resume-card">
+                    <div class="my-resume-card-top">
+                        <span class="my-resume-tag">@student.Speciality</span>
+                        <span class="my-resume-id">Резюме №@student.Id</span>
+                    </div>
+                    <h2>@student.Name</h2>
+                    <p class="my-resume-course">@student.Course</p>
+                    <div class="my-resume-info">
+                        <p><span>Email</span><strong>@student.Email</strong></p>
+                        <p><span>Телефон</span><strong>@student.Phone</strong></p>
+                    </div>
+                    <div class="my-resume-skills">
+                        <span class="my-resume-skills-title">Технологии</span>
+                        @if (student.Technologies.Length > 0)
+                        {
+                            <div class="my-resume-chips">
+                                @foreach (var technology in student.Technologies)
+                                {
+                                    <span>@technology</span>
+                                }
+                            </div>
+                        }
+                        else
+                        {
+                            <p class="my-resume-no-skills">Не указаны</p>
+                        }
+                    </div>
+                    <div class="my-resume-actions">
+                        <a asp-page="/Resume" asp-route-id="@student.Id">Подробнее</a>
+                        <a class="my-resume-edit" asp-page="/EditResume" asp-route-id="@student.Id">Изменить</a>
+                        <form method="post" asp-page-handler="Delete" asp-route-id="@student.Id"
+                              onsubmit="return confirm('Удалить это резюме?');">
+                            <button type="submit" class="my-resume-delete">Удалить</button>
+                        </form>
+                    </div>
+                </article>
+            }
+        </div>
+    }
+</div>

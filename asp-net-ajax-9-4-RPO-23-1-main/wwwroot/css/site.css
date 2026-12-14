@@ -756,3 +756,177 @@ body {
     .auth-card { padding: 30px 23px 26px; border-radius: 17px; }
     .auth-card h1 { font-size: 25px; }
 }
+
+
+/* МОИ РЕЗЮМЕ */
+.my-resumes-page {
+    max-width: 1100px;
+    margin: 42px auto 70px;
+    padding: 0 20px;
+}
+.my-resumes-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 34px 38px;
+    border-radius: 22px;
+    color: #fff;
+    background: linear-gradient(120deg, #202b50, #425fc4 68%, #6d59d9);
+    box-shadow: 0 14px 35px rgba(45, 65, 130, .16);
+}
+.my-resumes-label {
+    margin: 0 0 10px;
+    color: #cbd7ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.my-resumes-hero h1 {
+    margin: 0 0 9px;
+    font-size: 32px;
+}
+.my-resumes-hero p:last-child {
+    margin: 0;
+    color: #e1e7ff;
+    line-height: 1.6;
+}
+.my-resumes-create {
+    flex-shrink: 0;
+    padding: 13px 18px;
+    border-radius: 10px;
+    background: #fff;
+    color: #304caa;
+    text-decoration: none;
+    font-weight: 700;
+}
+.my-resumes-create:hover { background: #edf1ff; color: #263d91; }
+.my-resumes-summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 28px 0 18px;
+    color: #667085;
+    font-weight: 600;
+}
+.my-resumes-summary strong {
+    display: inline-grid;
+    place-items: center;
+    min-width: 30px;
+    height: 30px;
+    padding: 0 8px;
+    border-radius: 9px;
+    background: #eaf0ff;
+    color: #3158c5;
+}
+.my-resumes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.my-resume-card {
+    padding: 25px;
+    border: 1px solid #e6eaf2;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(31, 45, 82, .06);
+    transition: transform .2s ease, box-shadow .2s ease;
+    overflow-wrap: anywhere;
+}
+.my-resume-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(31, 45, 82, .10);
+}
+.my-resume-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.my-resume-tag {
+    padding: 7px 10px;
+    border-radius: 8px;
+    background: #edf1ff;
+    color: #3459bf;
+    font-size: 12px;
+    font-weight: 700;
+}
+.my-resume-id { color: #98a1b3; font-size: 12px; }
+.my-resume-card h2 {
+    margin: 19px 0 5px;
+    color: #202943;
+    font-size: 23px;
+}
+.my-resume-course { margin: 0; color: #7b8498; font-size: 14px; }
+.my-resume-info {
+    display: grid;
+    gap: 10px;
+    margin-top: 21px;
+    padding: 16px 0;
+    border-top: 1px solid #edf0f5;
+    border-bottom: 1px solid #edf0f5;
+}
+.my-resume-info p { display: flex; justify-content: space-between; gap: 12px; margin: 0; font-size: 13px; }
+.my-resume-info span, .my-resume-skills-title { color: #8992a5; }
+.my-resume-info strong { color: #3b4357; font-weight: 600; text-align: right; }
+.my-resume-skills { margin-top: 17px; }
+.my-resume-skills-title { font-size: 12px; font-weight: 700; }
+.my-resume-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+.my-resume-chips span {
+    padding: 6px 9px;
+    border-radius: 7px;
+    background: #f2f4fa;
+    color: #525d78;
+    font-size: 12px;
+}
+.my-resume-no-skills { color: #8992a5; font-size: 13px; }
+.my-resume-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 22px;
+}
+.my-resume-actions a, .my-resume-actions button {
+    display: inline-block;
+    padding: 9px 12px;
+    border: 0;
+    border-radius: 8px;
+    background: #315bd0;
+    color: #fff;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+.my-resume-actions .my-resume-edit { background: #edf1ff; color: #3155b5; }
+.my-resume-actions form { margin: 0; margin-left: auto; }
+.my-resume-actions .my-resume-delete { background: #fff0f0; color: #c33e4b; }
+.my-resume-actions .my-resume-delete:hover { background: #ffe1e3; }
+.my-resumes-empty {
+    padding: 55px 25px;
+    border: 1px dashed #cbd3e3;
+    border-radius: 18px;
+    background: #fff;
+    text-align: center;
+}
+.my-resumes-empty-icon {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 15px;
+    border-radius: 16px;
+    background: #edf1ff;
+    color: #315bd0;
+    font-size: 28px;
+}
+.my-resumes-empty h2 { margin: 0 0 8px; color: #27314c; }
+.my-resumes-empty p { color: #7a8499; }
+.my-resumes-empty a { display: inline-block; margin-top: 10px; color: #315bd0; font-weight: 700; }
+@media (max-width: 700px) {
+    .my-resumes-hero { align-items: flex-start; flex-direction: column; padding: 27px 24px; }
+    .my-resumes-grid { grid-template-columns: 1fr; }
+    .my-resume-actions form { margin-left: 0; }
+}

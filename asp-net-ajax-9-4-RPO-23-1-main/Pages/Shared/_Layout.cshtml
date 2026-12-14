@@ -26,6 +26,7 @@
                 
                 @if (User.Identity?.IsAuthenticated == true)
                 {
+                    <a asp-page="/MyResumes">Мои резюме</a>
                     <a class="nav-link btn btn-link" asp-page="/Account/Logout">Выйти</a>
                 }
                 else
