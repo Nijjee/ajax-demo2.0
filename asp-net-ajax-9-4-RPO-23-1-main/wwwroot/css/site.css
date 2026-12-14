@@ -594,3 +594,165 @@ body {
         padding: 22px;
     }
 }
+
+/* АВТОРИЗАЦИЯ — собственное оформление CollegeJob */
+.auth-page {
+    min-height: 610px;
+    padding: 58px 20px 70px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    background:
+        radial-gradient(circle at 15% 15%, rgba(53, 99, 233, .09), transparent 28%),
+        radial-gradient(circle at 85% 75%, rgba(94, 72, 190, .08), transparent 30%),
+        #f4f6fb;
+}
+.auth-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 38px 42px 32px;
+    border: 1px solid #e6eaf3;
+    border-radius: 22px;
+    background: #fff;
+    box-shadow: 0 18px 55px rgba(27, 39, 75, .09);
+}
+.auth-card-compact { max-width: 440px; }
+.auth-mark {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #3563e9, #6d59d9);
+    color: #fff;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    box-shadow: 0 8px 18px rgba(53, 99, 233, .22);
+}
+.auth-eyebrow {
+    margin: 24px 0 9px;
+    color: #5571bd;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.auth-card h1 {
+    margin: 0;
+    color: #171d31;
+    font-size: 29px;
+    line-height: 1.2;
+    letter-spacing: -.7px;
+}
+.auth-description {
+    margin: 12px 0 0;
+    color: #778096;
+    font-size: 14px;
+    line-height: 1.65;
+}
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 27px;
+}
+.auth-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #30384d;
+    font-size: 13px;
+    font-weight: 700;
+}
+.auth-field input {
+    width: 100%;
+    min-height: 48px;
+    padding: 0 14px;
+    border: 1px solid #dfe4ef;
+    border-radius: 10px;
+    outline: none;
+    background: #fbfcff;
+    color: #20283c;
+    font: inherit;
+    font-size: 14px;
+    transition: border-color .2s, box-shadow .2s, background .2s;
+}
+.auth-field input::placeholder { color: #a4acbd; }
+.auth-field input:focus {
+    border-color: #5579ed;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(85, 121, 237, .12);
+}
+.auth-submit {
+    width: 100%;
+    min-height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 0;
+    border-radius: 10px;
+    background: linear-gradient(100deg, #315fe0, #6655d4);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(67, 91, 207, .2);
+    transition: transform .2s, box-shadow .2s, filter .2s;
+}
+.auth-submit:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+    box-shadow: 0 11px 22px rgba(67, 91, 207, .27);
+}
+.auth-submit span { font-size: 19px; line-height: 1; }
+.auth-switch {
+    margin: 23px 0 0;
+    color: #747e93;
+    text-align: center;
+    font-size: 13px;
+}
+.auth-switch a {
+    color: #3e63d5;
+    font-weight: 700;
+    text-decoration: none;
+}
+.auth-switch a:hover { text-decoration: underline; }
+.auth-note {
+    margin: 24px 0 0;
+    padding-top: 18px;
+    border-top: 1px solid #edf0f6;
+    color: #9aa2b2;
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.6;
+}
+.auth-error, .auth-validation-summary {
+    display: block;
+    margin-top: 6px;
+    color: #c33e55;
+    font-size: 12px;
+}
+.auth-validation-summary:empty { display: none; }
+.auth-validation-summary ul { margin: 0; padding-left: 18px; }
+.auth-field input.input-validation-error { border-color: #d65b70; }
+.logout-question {
+    margin: 22px 0 0;
+    color: #525d73;
+    font-size: 14px;
+}
+.logout-card .auth-form { gap: 12px; }
+.auth-cancel {
+    display: block;
+    padding: 12px;
+    color: #66718a;
+    text-align: center;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+.auth-cancel:hover { color: #315fe0; }
+@media (max-width: 540px) {
+    .auth-page { min-height: 0; padding: 30px 14px 45px; }
+    .auth-card { padding: 30px 23px 26px; border-radius: 17px; }
+    .auth-card h1 { font-size: 25px; }
+}

@@ -17,8 +17,12 @@ public class LogoutModel : PageModel
     // {
     //     return RedirectToPage("/Index");
     // }
-    public void OnGet()
+    public IActionResult OnGet()
     {
+        if (User.Identity?.IsAuthenticated != true)
+            return RedirectToPage("/Account/Login");
+
+        return Page();
     }
     public async Task<IActionResult> OnPostAsync()
     {

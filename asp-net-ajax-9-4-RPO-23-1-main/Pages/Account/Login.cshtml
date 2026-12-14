@@ -1,21 +1,38 @@
 @page
 @model aspnetWebApp.Pages.Account.LoginModel
+@{
+    ViewData["Title"] = "Вход";
+}
 
-<div class="auth-container">
-    <h1>Вход в аккаунт</h1>
-    <form method="post" class="auth-form">
-        <div>
-            <label asp-for="Input.Email">Email</label>
-            <input asp-for="Input.Email" type="email">
-            <span asp-validation-for="Input.Email"></span>
-        </div>
-        <div>
-            <label asp-for="Input.Password">Пароль</label>
-            <input asp-for="Input.Password" type="password">
-            <span asp-validation-for="Input.Password"></span>
-        </div>
-        <button type="submit">Войти</button>
-    </form>
+<section class="auth-page">
+    <div class="auth-card auth-card-compact">
+        <div class="auth-mark">CJ</div>
+        <p class="auth-eyebrow">COLLEGEJOB · С РАДОСТЬЮ СНОВА</p>
+        <h1>С возвращением!</h1>
+        <p class="auth-description">Войди в аккаунт, чтобы продолжить работу со своим резюме.</p>
 
-    <div asp-validation-summary="All"></div>
-</div>
+        <form method="post" class="auth-form">
+            <div asp-validation-summary="ModelOnly" class="auth-validation-summary"></div>
+
+            <div class="auth-field">
+                <label asp-for="Input.Email">Электронная почта</label>
+                <input asp-for="Input.Email" type="email" placeholder="name@example.com" autocomplete="username" />
+                <span asp-validation-for="Input.Email" class="auth-error"></span>
+            </div>
+
+            <div class="auth-field">
+                <label asp-for="Input.Password">Пароль</label>
+                <input asp-for="Input.Password" type="password" placeholder="Твой пароль" autocomplete="current-password" />
+                <span asp-validation-for="Input.Password" class="auth-error"></span>
+            </div>
+
+            <button type="submit" class="auth-submit">Войти в аккаунт <span>→</span></button>
+        </form>
+
+        <p class="auth-switch">Впервые на CollegeJob? <a asp-page="/Account/Register">Создать аккаунт</a></p>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
